@@ -1,4 +1,4 @@
-This is the OFFICIAL HELP page!
+This is the OFFICIAL PYBOT DOCS!
 
 This is PyBot! it is a functional chatbot written in python3 and which has a number of great uses in its long lines of code. so I thought we could go and name off a few.
 
